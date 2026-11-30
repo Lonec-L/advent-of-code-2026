@@ -28,5 +28,8 @@ make 10
 > Tested on Mac OS with Apple clang version 21.0.0
 
 <!--- advent_readme_stars table --->
+## 2026 Results
 
+| Day | Part 1 | Part 2 |
+| :---: | :---: | :---: |
 <!--- advent_readme_stars table --->
